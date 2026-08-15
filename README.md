@@ -1,4 +1,4 @@
-[![Deploy on Bot-Hosting](https://bot-hosting.net/assets/deploy-badge.svg)](https://bot-hosting.net/deploy?source=template&template=discord-login-flow)
+[![Deploy on Bot-Hosting](https://bot-hosting.net/assets/deploy-badge.svg)](https://bot-hosting.net/deploy?source=template&template=discord-login-flow&aff=zillyjs)
 
 # Discord Login Template
 
